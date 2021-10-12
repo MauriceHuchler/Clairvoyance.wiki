@@ -4,4 +4,3 @@ Welcome to the Clairvoyance wiki!
 
 
 
-[zurück zur Hauptseite](Home)
