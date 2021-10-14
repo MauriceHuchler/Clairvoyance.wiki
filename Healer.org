@@ -1,0 +1,14 @@
+* Healer
+*** Beschreibung:
+Repräsentiert den Heal 
+
+*** Eigenschaften:
+|maximales Leben|150|
+|Leben zu Beginn|100|
+|Schaden|10|
+|Heilung|20|
+|Stärke|0|
+|Fähigkeitsstärke|20|
+|Rüstung|0|
+|Mana|0|
+|Schritte|6|
