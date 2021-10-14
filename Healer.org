@@ -16,3 +16,9 @@ Repräsentiert den Heal
 *** Skills
 1. [[Skills/Lebensregeneration][Lebensregeneration]]
 2. 
+
+**** Navigation
+[[Held*innen][zurück zu Held*innen Übersicht]]
+
+[[Home][Home]]
+
