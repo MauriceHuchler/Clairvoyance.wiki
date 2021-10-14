@@ -1,6 +1,6 @@
 # Home
 - [Home](Home)
-# Charakters
+# Held*innen
 - [Healer](Healer)
 - [Scout](Scout)
 - [Tanky](Tanky)
