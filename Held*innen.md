@@ -1,4 +1,4 @@
-# [Healer](Healer)
+## [Healer](Healer)
 
-# [Scout](Scout)
-# [Tanky](Tanky)
+## [Scout](Scout)
+## [Tanky](Tanky)
