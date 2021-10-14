@@ -3,11 +3,20 @@
 Repräsentiert den Heal 
 
 * Eigenschaften:
-|Eins|zwei|drei|
+|maximales Leben|150|
+|Leben zu Beginn|100|
+|Schaden|20|
+|Heilung|20|
+|Stärke|5|
+|Fähigkeitsstärke|20|
+|Rüstung|100|
+|Mana|100|
+|Schritte|6|
+
 
 
 # Runner
 
 # Tank
 
-[zurück zur Hauptseite](Home)
+[[Home][zurück zur Hauptseite]]
