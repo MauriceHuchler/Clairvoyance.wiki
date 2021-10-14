@@ -12,3 +12,7 @@ Repräsentiert den Heal
 |Rüstung|0|
 |Mana|0|
 |Schritte|6|
+
+*** Skills
+1. [[Skills/Lebensregeneration][Lebensregeneration]]
+2. 
