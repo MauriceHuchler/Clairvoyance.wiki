@@ -1,4 +1,3 @@
-* Healer
 *** Beschreibung:
 Repräsentiert den Heal 
 
