@@ -14,7 +14,7 @@ Repräsentiert den Heal
 |Schritte|6|
 
 *** Skills
-1. Lebensregeneration
+1. [[Skills/Lebensregeneration][Lebensregeneration]]
 2. 
 
 
