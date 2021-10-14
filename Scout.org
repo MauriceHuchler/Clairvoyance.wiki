@@ -1,5 +1,3 @@
-
-* Scout
 *** Beschreibung:
 Kleiner mobiler Charakter mit wenig Leben und Kampfstärke.
 
