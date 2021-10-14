@@ -4,3 +4,7 @@
 - [Healer](Healer)
 - [Scout](Scout)
 - [Tanky](Tanky)
+
+# Skills
+ - ## [Healer](Healer)
+ > [Lebensregeneration](Lebensregeneration)
