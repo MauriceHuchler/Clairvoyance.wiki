@@ -32,7 +32,7 @@ Kleiner mobiler Charakter mit wenig Leben und Kampfstärke.
 
 * Tanky
 *** Beschreibung:
-klasischer Tank mit viel Leben und Rüstung. Die Mobilität ist gering.
+klassischer Tank mit viel Leben und Rüstung. Die Mobilität ist gering.
 
 *** Eigenschaften:
 |maximales Leben|400|
