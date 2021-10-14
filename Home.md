@@ -1,6 +1,6 @@
 Welcome to the Clairvoyance wiki!
 
-[Held*innen](Charakters)
+[Held*innen](Held*innen)
 
 
 
