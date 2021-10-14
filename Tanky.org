@@ -1,0 +1,13 @@
+*** Beschreibung:
+klassischer Tank mit viel Leben und Rüstung. Die Mobilität ist gering.
+
+*** Eigenschaften:
+|maximales Leben|400|
+|Leben zu Beginn|300|
+|Schaden|20|
+|Heilung|0|
+|Stärke|0|
+|Fähigkeitsstärke|0|
+|Rüstung|0|
+|Mana|0|
+|Schritte|2|
