@@ -1,6 +1,12 @@
 Welcome to the Clairvoyance wiki!
 
-[Held*innen](Held*innen)
+# [Spielablauf](Spielablauf)
+
+# [Held*innen](Held*innen)
+
+# [Skills](Skills)
+
+# [Buffs](Buffs)
 
 
 
