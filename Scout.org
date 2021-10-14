@@ -1,0 +1,15 @@
+
+* Scout
+*** Beschreibung:
+Kleiner mobiler Charakter mit wenig Leben und Kampfstärke.
+
+*** Eigenschaften:
+|maximales Leben|50|
+|Leben zu Beginn|25|
+|Schaden|10|
+|Heilung|0|
+|Stärke|0|
+|Fähigkeitsstärke|0|
+|Rüstung|0|
+|Mana|0|
+|Schritte|10|
