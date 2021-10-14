@@ -13,6 +13,10 @@ Repräsentiert den Heal
 |Mana|0|
 |Schritte|6|
 
+*** Skills
+1. Lebensregeneration
+2. 
+
 
 
 * Scout
