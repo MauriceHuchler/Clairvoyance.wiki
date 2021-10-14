@@ -1,4 +1,0 @@
-# Home 
-# Charaktere
-# Fähigkeiten
-# Buffs
