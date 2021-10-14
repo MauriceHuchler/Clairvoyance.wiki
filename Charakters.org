@@ -2,7 +2,7 @@
 *** Beschreibung:
 Repräsentiert den Heal 
 
-* Eigenschaften:
+*** Eigenschaften:
 |maximales Leben|150|
 |Leben zu Beginn|100|
 |Schaden|20|
@@ -15,8 +15,8 @@ Repräsentiert den Heal
 
 
 
-# Runner
+* Runner
 
-# Tank
+* Tank
 
 [[Home][zurück zur Hauptseite]]
