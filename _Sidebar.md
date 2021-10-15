@@ -1,5 +1,6 @@
 # Home
 - [Home](Home)
+- [Spielablauf](Spielablauf)
 # Held*innen
 - [Healer](Healer)
 - [Scout](Scout)
