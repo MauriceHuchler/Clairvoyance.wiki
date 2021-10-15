@@ -2,7 +2,7 @@
 *Du* als Spieler*in wählst dein Team aus verschiedenen Einheiten aus. Dabei kannst du zwischen verschiedenen *[Held*innen](docs/Characters.md)* wählen und somit dein*e ganz eigenes *Loadout* kreiren.
 
 ### Planphase
-Jeder Held kann sich in der Planphase zwischen Zwei Sachen wählen.
+Jeder Spieler hat 3 Held*innen zut auswahl. Jeder dieser Held*innen kann nur eine Sache pro Spielzug ausführen, dabei hat er Zwei Möglihckeiten:
 
 1. Bewegen
 2. Fähigkeit ausführen
