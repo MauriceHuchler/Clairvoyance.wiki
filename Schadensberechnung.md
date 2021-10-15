@@ -1,4 +1,4 @@
-# Einleitung
+## Einleitung
 
 Die Schadensberechnung in Clairvoyance hängt immer von Zwei Faktoren ab: 
 
@@ -6,7 +6,7 @@ Zum einen von dem Grundwert der Einheit, zum anderen von der Art des Skills. Phy
 
 Es gibt ebenfalls Möglichkeiten Schaden zu reduzieren. Die Schadensreduzierung skaliert nur mit dem Wert Grundrüstung.
 
-# Nahkampf
+## Nahkampf
 
      Grundschaden * ( 100 + Grundstärke / 100 );
       Beispiel:
@@ -19,7 +19,7 @@ Es gibt ebenfalls Möglichkeiten Schaden zu reduzieren. Die Schadensreduzierung 
       Schaden = 22
 
 
-# Fähigkeitsschaden
+## Fähigkeitsschaden
 
       Grundschaden * ( 100 + Grundfähigkeitsstärke / 50 );
       Beispiel:
