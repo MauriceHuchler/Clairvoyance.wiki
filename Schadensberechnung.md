@@ -6,7 +6,8 @@ Zum einen von dem Schaden welcher der Angreifer ausführt.
 
 ### Skill-Schaden von Angreifer
 
-     Skill * ( 100 + Grundstärke / 100 );
+**Skill * ( 100 + Grundstärke / 100 )**
+
       Beispiel:
 
       Nahkampf-Skill = 20
