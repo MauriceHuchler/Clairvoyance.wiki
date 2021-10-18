@@ -2,31 +2,29 @@
 
 Die Schadensberechnung in Clairvoyance hängt immer von Zwei Faktoren ab: 
 
-Zum einen von dem Grundwert der Einheit, zum anderen von der Art des Skills. Physische angriffe, sowie Nahkampf, skalieren immer auf Stärke. Angriffe wie Zauber oder Heilungen skalieren auf der Fähigkeitsstärke.
+Zum einen von dem Schaden welcher der Angreifer ausführt.
 
-Es gibt ebenfalls Möglichkeiten Schaden zu reduzieren. Die Schadensreduzierung skaliert nur mit dem Wert Grundrüstung.
+### Skill-Schaden von Angreifer
 
-### Nahkampf
-
-     Grundschaden * ( 100 + Grundstärke / 100 );
+     Skill * ( 100 + Grundstärke / 100 );
       Beispiel:
 
-      Grundschade = 20
+      Nahkampf-Skill = 20
       Grundstärke = 10
 
       20 * ( 110 / 100 ) 
-      20 * 1,1 = 22`
+      20 * 1,1 = 22
       Schaden = 22
 
+### Rüstung des Verteidigers
 
-### Fähigkeitsschaden
-
-      Grundschaden * ( 100 + Grundfähigkeitsstärke / 50 );
+     ankommenderSchaden * ( 100 / 100 + Rüstung )
       Beispiel:
 
-      Grundschade = 20
-      GrundFähigkeitsstärke = 10
+      ankommenderSchaden = 22
+      Rüstung = 100 ( Repräsentiert 50% Schadensreduzierung ) 
+      
+      22 * ( 100 / 200 )
+      finaler Schaden an Einheit = 11
 
-      20 * ( 110 / 100 ) 
-      20 * 1,1 = 22`
-      Schaden = 22
+
